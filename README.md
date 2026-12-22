@@ -1,4 +1,4 @@
-
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/4d6b667a-1ca3-4b55-ad50-e9088a8219a3" />
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:141E30,100:243B55&text=Mohit%20Kumhar&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Agent%20Builder%20%7C%20Data%20Science&descAlignY=58&descSize=18" alt="Mohit Kumhar profile banner" />
 </div>
@@ -169,6 +169,8 @@ Hi, I am **Mohit Kumhar**, a self-taught Python developer from India who likes b
   </a>
   <a href="https://leetcode.com/mohitkumhar/">
     <img src="https://assets.leetcode.com/static_assets/others/2025.gif" alt="LeetCode 2025 annual badge" width="120" />
+  <a href="https://leetcode.com/mohitkumhar/">
+    <img src="https://assets.leetcode.com/static_assets/marketing/1000.gif" alt="LeetCode 2025 annual badge" width="120" />
   </a>
 </div>
 
